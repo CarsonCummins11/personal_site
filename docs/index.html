@@ -6,6 +6,7 @@
         </head>
         <script>
             function set_panel(panel_name) {
+                return;
                 if (panel_name == "adventure") {
                     document.querySelector("#adventure-div").hidden = false;
                     document.querySelector("#professional-div").hidden = true;
@@ -459,27 +460,6 @@
                     Cummins
                 </div>
             </a>
-            <div class="panel-switcher">
-                <button
-                    id="adventure-panel-choose"
-                    class="panel-choice"
-                    onclick="set_panel('adventure')"
-                    style="
-                        border-radius: 6px 0px 0px 6px;
-                        background-color: #b0b0b0;
-                    "
-                >
-                    ⛰️
-                </button>
-                <button
-                    class="panel-choice"
-                    id="professional-panel-choose"
-                    style="border-radius: 0px 6px 6px 0px"
-                    onclick="set_panel('professional')"
-                >
-                    💻
-                </button>
-            </div>
         </div>
         <div id="adventure-div" hidden>
             <div
